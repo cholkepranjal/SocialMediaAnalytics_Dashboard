@@ -134,7 +134,7 @@ SocialMediaAnalytics_Dashboard/
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/cholkepranjal/SocialMediaAnalytics_Dashboard.git
 ```
 
 ### Step 2: Open the project folder
@@ -191,6 +191,18 @@ http://127.0.0.1:5000
 
 The project generates three visualizations:
 
+
+### Execution Screenshots
+
+**1. Data Processing Output**
+
+![Data Processing](reports/screenshots/data_processing.png)
+
+**2. Flask Dashboard Running**
+
+![Dashboard Running](reports/screenshots/dashboard_running.png)
+
+
 ### Engagement Trend
 Shows changes in total engagement over time.
 
@@ -208,18 +220,29 @@ Shows engagement patterns across days and hours.
 
 ## 9. Dataset Description
 
-The project uses a social media dataset containing post information, timestamps, platforms, text content, sentiment labels, and engagement metrics.
+The project uses a social media dataset containing 12,000 records and 28 columns.
 
-A separate messy dataset is generated to demonstrate data preprocessing, including mixed date formats, compact numeric values, missing values, and duplicate records.
+The dataset includes:
+- Post information such as post ID and timestamp.
+- Social media platforms and user locations.
+- Text content, hashtags, mentions and keywords.
+- Sentiment labels, sentiment scores and emotion types.
+- Engagement metrics such as likes, shares, comments and impressions.
+- Brand names, product names and campaign details.
 
-**Dataset source:** [Add Kaggle dataset name and link here]
+A separate messy dataset is generated using `generate_data.py` to demonstrate data preprocessing. It includes mixed date formats, compact numeric values (K/M), missing values and duplicate records.
+
+**Dataset file:** `dataset/raw_social_media.csv`
 
 ## 10. Group Members
 
-- Member 1: [Enter name]
-- Member 2: [Enter name]
+| Member   | Name                  | Roll Number |
+|----------|-----------------------| ------------|
+| Member 1 | Pranjal Vasant Cholke | FM1112      |
+| Member 2 | Narayan Avhad         | FM1109      |
 
 **Group Number:** G09
+**Project ID:** P19
 
 ## 11. Future Enhancements
 
