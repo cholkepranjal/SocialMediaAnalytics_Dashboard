@@ -1,0 +1,261 @@
+
+/* =================================
+   GENERAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6fb;
+    color: #202938;
+}
+
+
+/* =================================
+   SIDEBAR
+================================= */
+
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #172238;
+    color: white;
+    padding: 25px 18px;
+    z-index: 1000;
+}
+
+.sidebar h4 {
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.sidebar hr {
+    border-color: #536078;
+}
+
+.sidebar a {
+    display: block;
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 13px 12px;
+    margin: 7px 0;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: #30425f;
+    color: white;
+}
+
+
+/* =================================
+   MAIN CONTENT
+================================= */
+
+.main-content {
+    margin-left: 240px;
+    padding: 30px;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.dashboard-header h2 {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.dashboard-header p {
+    color: #758196;
+    margin: 0;
+}
+
+.status {
+    background: #dcfce7;
+    color: #15803d;
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* =================================
+   SECTION TITLES
+================================= */
+
+section {
+    margin-bottom: 35px;
+}
+
+.section-title {
+    font-weight: bold;
+    margin-bottom: 18px;
+    color: #172238;
+}
+
+
+/* =================================
+   STAT CARDS
+================================= */
+
+.stat-card {
+    background: white;
+    padding: 23px;
+    border-radius: 12px;
+    min-height: 120px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+    border: 1px solid #e8edf4;
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.08);
+}
+
+.stat-card p {
+    color: #758196;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.stat-card h3 {
+    font-size: 23px;
+    font-weight: bold;
+    color: #263b65;
+    overflow-wrap: anywhere;
+}
+
+
+/* =================================
+   CHART CARDS
+================================= */
+
+.chart-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+    border: 1px solid #e8edf4;
+    margin-bottom: 15px;
+}
+
+.chart-card h5 {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.chart-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/* =================================
+   SENTIMENT INFORMATION
+================================= */
+
+.sentiment-info {
+    min-height: 100%;
+}
+
+.sentiment-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 5px;
+    border-bottom: 1px solid #edf0f5;
+    font-size: 16px;
+}
+
+.sentiment-item strong {
+    color: #263b65;
+}
+
+
+/* =================================
+   TABLES
+================================= */
+
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background: #f0f3f8;
+    color: #263b65;
+    padding: 14px;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 13px;
+    vertical-align: middle;
+}
+
+.table tbody tr:hover {
+    background: #f8faff;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    text-align: center;
+    padding: 25px 10px;
+    color: #758196;
+    border-top: 1px solid #e3e8f0;
+    margin-top: 30px;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .sidebar a {
+        display: inline-block;
+        padding: 9px;
+        font-size: 13px;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 18px;
+    }
+
+    .dashboard-header h2 {
+        font-size: 22px;
+    }
+
+    .stat-card h3 {
+        font-size: 20px;
+    }
+
+}
