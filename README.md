@@ -254,3 +254,11 @@ A separate messy dataset is generated using `generate_data.py` to demonstrate da
 ## 12. Resume Description
 
 Developed a Social Media Engagement and Sentiment Analytics Tool using Python, Flask, Pandas, NumPy, and Matplotlib to clean social media datasets, extract text features using regular expressions, perform dictionary-based sentiment analysis, analyze engagement patterns, and visualize insights through an interactive web dashboard.
+
+
+
+## 13. Project Demo Video
+
+Watch the complete working demonstration of our project:
+
+[Click here to watch the Social Media Analytics Demo](https://drive.google.com/file/d/1-8D7hiNksRmalWZfI0paSmferRsSTkHh/view?usp=sharing)
